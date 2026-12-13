@@ -1,0 +1,23 @@
+{
+  "channel": "حكاية كل ليلة",
+  "updated": "2026-12-13",
+  "videos": [
+    {
+      "id": "CFKmgNQ69WY",
+      "title": "كليوباترا أقرب لهبوط الإنسان على القمر من بناء الهرم",
+      "published": "2026-12-12",
+      "url": "https://www.youtube.com/shorts/CFKmgNQ69WY",
+      "thumbnail": "https://i.ytimg.com/vi/CFKmgNQ69WY/hqdefault.jpg",
+      "duration": "0:46",
+      "description": "كليوباترا عاشت أقرب لزمن هبوط الإنسان على القمر من زمن بناء الهرم الأكبر."
+    },
+    {
+      "id": "FAqMbbgBQSo",
+      "title": "أول إضراب في تاريخ البشرية... حصل في مصر",
+      "published": "2026-12-13",
+      "url": "https://www.youtube.com/shorts/FAqMbbgBQSo",
+      "thumbnail": "https://i.ytimg.com/vi/FAqMbbgBQSo/hqdefault.jpg",
+      "duration": "0:59"
+    }
+  ]
+}
