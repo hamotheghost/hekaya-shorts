@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -134,6 +134,15 @@
       "url": "https://youtube.com/shorts/VVIVjMMLLCQ",
       "thumbnail": "https://i.ytimg.com/vi/VVIVjMMLLCQ/hqdefault.jpg",
       "duration": "0:57",
+      "status": "published"
+    },
+    {
+      "id": "zHAkBkb8r_g",
+      "title": "أستراليا أعلنت حرب على طيور... وخسرت",
+      "published": "2026-12-16",
+      "url": "https://youtube.com/shorts/zHAkBkb8r_g",
+      "thumbnail": "https://i.ytimg.com/vi/zHAkBkb8r_g/hqdefault.jpg",
+      "duration": "0:52",
       "status": "published"
     }
   ]
