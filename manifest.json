@@ -155,6 +155,50 @@
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep16.mp4",
       "videoSize": 17037541
+    },
+    {
+      "id": "hekaya-ep17",
+      "title": "جزيرة على خرايط العالم من ١٤٠ سنة... ومحدش لاقاها",
+      "published": "",
+      "url": "",
+      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep17.jpg",
+      "duration": "0:59",
+      "status": "scheduled",
+      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep17.mp4",
+      "videoSize": 17628675
+    },
+    {
+      "id": "hekaya-ep18",
+      "title": "٤٠٠ واحد رقصوا شهر كامل... ومحدش عارف ليه",
+      "published": "",
+      "url": "",
+      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep18.jpg",
+      "duration": "0:59",
+      "status": "scheduled",
+      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep18.mp4",
+      "videoSize": 17718373
+    },
+    {
+      "id": "hekaya-ep19",
+      "title": "بحيرة قتلت ١٧٤٦ واحد في ليلة... وكلهم كانوا نايمين",
+      "published": "",
+      "url": "",
+      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep19.jpg",
+      "duration": "0:59",
+      "status": "scheduled",
+      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep19.mp4",
+      "videoSize": 17726733
+    },
+    {
+      "id": "hekaya-ep20",
+      "title": "موجة عسل أسود قتلت ٢١ واحد... وبسرعة عربية",
+      "published": "",
+      "url": "",
+      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep20.jpg",
+      "duration": "0:59",
+      "status": "scheduled",
+      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep20.mp4",
+      "videoSize": 17652812
     }
   ]
 }
