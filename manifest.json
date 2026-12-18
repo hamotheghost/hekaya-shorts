@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -180,14 +180,14 @@
     },
     {
       "id": "hekaya-ep19",
-      "title": "بحيرة قتلت ١٧٤٦ واحد في ليلة... وكلهم كانوا نايمين",
+      "title": "بحيرة قتلت ١٧٤٦ واحد في ليلة... ومن غير ما حد يشوف حاجة",
       "published": "",
       "url": "",
-      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep19.jpg",
-      "duration": "0:59",
+      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep19-v2.jpg",
+      "duration": "0:57",
       "status": "scheduled",
-      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep19.mp4",
-      "videoSize": 17726733
+      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep19-v2.mp4",
+      "videoSize": 17053420
     },
     {
       "id": "hekaya-ep20",
@@ -199,6 +199,50 @@
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep20.mp4",
       "videoSize": 17652812
+    },
+    {
+      "id": "hekaya-ep21",
+      "title": "٩ شباب ماتوا في ليلة واحدة... والقضية اتقفلت مرتين",
+      "published": "",
+      "url": "",
+      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep21.jpg",
+      "duration": "1:00",
+      "status": "scheduled",
+      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep21.mp4",
+      "videoSize": 18015096
+    },
+    {
+      "id": "hekaya-ep22",
+      "title": "انفجار شال غابة بحجم مدينة... ومن غير حفرة",
+      "published": "",
+      "url": "",
+      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep22.jpg",
+      "duration": "0:56",
+      "status": "scheduled",
+      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep22.mp4",
+      "videoSize": 16565214
+    },
+    {
+      "id": "hekaya-ep23",
+      "title": "بنات كانوا بيلحسوا السم كل يوم... عشان الساعة تنوّر",
+      "published": "",
+      "url": "",
+      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep23.jpg",
+      "duration": "0:49",
+      "status": "scheduled",
+      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep23.mp4",
+      "videoSize": 14904990
+    },
+    {
+      "id": "hekaya-ep24",
+      "title": "حريقة قتلت أكتر من ألفين... ومحدش سمع عنها",
+      "published": "",
+      "url": "",
+      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep24.jpg",
+      "duration": "0:59",
+      "status": "scheduled",
+      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep24.mp4",
+      "videoSize": 17901632
     }
   ]
 }
