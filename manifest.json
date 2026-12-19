@@ -154,7 +154,8 @@
       "duration": "0:58",
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep16.mp4",
-      "videoSize": 17037541
+      "videoSize": 17037541,
+      "scheduledFor": "2026-12-19T14:00+02:00"
     },
     {
       "id": "hekaya-ep17",
@@ -165,7 +166,8 @@
       "duration": "0:59",
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep17.mp4",
-      "videoSize": 17628675
+      "videoSize": 17628675,
+      "scheduledFor": "2026-12-20T14:00+02:00"
     },
     {
       "id": "hekaya-ep18",
@@ -176,7 +178,8 @@
       "duration": "0:59",
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep18.mp4",
-      "videoSize": 17718373
+      "videoSize": 17718373,
+      "scheduledFor": "2026-12-21T14:00+02:00"
     },
     {
       "id": "hekaya-ep19",
@@ -187,7 +190,8 @@
       "duration": "0:57",
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep19-v2.mp4",
-      "videoSize": 17053420
+      "videoSize": 17053420,
+      "scheduledFor": "2026-12-22T14:00+02:00"
     },
     {
       "id": "hekaya-ep20",
@@ -198,7 +202,8 @@
       "duration": "0:59",
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep20.mp4",
-      "videoSize": 17652812
+      "videoSize": 17652812,
+      "scheduledFor": "2026-12-23T14:00+02:00"
     },
     {
       "id": "hekaya-ep21",
@@ -209,7 +214,18 @@
       "duration": "1:00",
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep21.mp4",
-      "videoSize": 18015096
+      "videoSize": 18015096,
+      "scheduledFor": "2026-12-24T14:00+02:00"
+    },
+    {
+      "id": "KKaMV6inERc",
+      "title": "أشهر رسالة تلغراف في التاريخ... والقصة مش زي ما بنقولها",
+      "published": "",
+      "url": "",
+      "thumbnail": "",
+      "duration": "1:00",
+      "status": "scheduled",
+      "scheduledFor": "2026-12-25T14:00+02:00"
     },
     {
       "id": "hekaya-ep22",
@@ -220,7 +236,8 @@
       "duration": "0:56",
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep22.mp4",
-      "videoSize": 16565214
+      "videoSize": 16565214,
+      "scheduledFor": "2026-12-26T14:00+02:00"
     },
     {
       "id": "hekaya-ep23",
@@ -231,7 +248,8 @@
       "duration": "0:49",
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep23.mp4",
-      "videoSize": 14904990
+      "videoSize": 14904990,
+      "scheduledFor": "2026-12-27T14:00+02:00"
     },
     {
       "id": "hekaya-ep24",
@@ -242,7 +260,8 @@
       "duration": "0:59",
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep24.mp4",
-      "videoSize": 17901632
+      "videoSize": 17901632,
+      "scheduledFor": "2026-12-28T14:00+02:00"
     }
   ]
 }
