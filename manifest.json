@@ -157,15 +157,13 @@
       "videoSize": 17037541
     },
     {
-      "id": "hekaya-ep17",
-      "title": "جزيرة على خرايط العالم من ١٤٠ سنة... ومحدش لاقاها",
+      "id": "w8bq-Mmsf6U",
+      "title": "جثة على شاطئ من غير اسم... وفضلت لغز ٧٤ سنة",
       "published": "",
       "url": "",
-      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep17.jpg",
-      "duration": "0:59",
+      "thumbnail": "",
+      "duration": "1:12",
       "status": "scheduled",
-      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep17.mp4",
-      "videoSize": 17628675,
       "scheduledFor": "2026-12-20T14:00+02:00"
     },
     {
@@ -261,6 +259,18 @@
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep24.mp4",
       "videoSize": 17901632,
       "scheduledFor": "2026-12-28T14:00+02:00"
+    },
+    {
+      "id": "hekaya-ep17",
+      "title": "جزيرة على خرايط العالم من ١٤٠ سنة... ومحدش لاقاها",
+      "published": "",
+      "url": "",
+      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep17.jpg",
+      "duration": "0:59",
+      "status": "scheduled",
+      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep17.mp4",
+      "videoSize": 17628675,
+      "scheduledFor": "2026-12-29T14:00+02:00"
     }
   ]
 }
