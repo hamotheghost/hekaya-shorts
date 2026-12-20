@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -159,14 +159,13 @@
     {
       "id": "61u1MaFfzLk",
       "title": "جثة على شاطئ من غير اسم... وفضلت لغز ٧٤ سنة",
-      "published": "",
-      "url": "",
+      "published": "2026-12-20",
+      "url": "https://youtube.com/shorts/61u1MaFfzLk",
       "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep25.jpg",
       "duration": "1:07",
-      "status": "scheduled",
+      "status": "published",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep25-v2.mp4",
-      "videoSize": 16774483,
-      "scheduledFor": "2026-12-20T14:00+02:00"
+      "videoSize": 16774483
     },
     {
       "id": "hekaya-ep18",
