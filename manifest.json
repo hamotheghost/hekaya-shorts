@@ -183,9 +183,11 @@
       "title": "القرآن اتجمع في كتاب واحد... بعد معركة مات فيها حُفّاظه",
       "published": "2026-12-21",
       "url": "https://youtube.com/shorts/iR_yGugiabE",
-      "thumbnail": "https://i.ytimg.com/vi/iR_yGugiabE/hqdefault.jpg",
+      "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep26.jpg",
       "duration": "1:07",
-      "status": "published"
+      "status": "published",
+      "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep26.mp4",
+      "videoSize": 17186317
     },
     {
       "id": "hekaya-ep19",
