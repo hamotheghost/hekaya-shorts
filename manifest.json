@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -168,16 +168,15 @@
       "videoSize": 16774483
     },
     {
-      "id": "hekaya-ep18",
+      "id": "gO2jATKkOhE",
       "title": "٤٠٠ واحد رقصوا شهر كامل... ومحدش عارف ليه",
-      "published": "",
-      "url": "",
+      "published": "2026-12-21",
+      "url": "https://youtube.com/shorts/gO2jATKkOhE",
       "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep18.jpg",
       "duration": "0:59",
-      "status": "scheduled",
+      "status": "published",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep18.mp4",
-      "videoSize": 17718373,
-      "scheduledFor": "2026-12-21T14:00+02:00"
+      "videoSize": 17718373
     },
     {
       "id": "hekaya-ep19",
