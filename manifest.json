@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -190,16 +190,15 @@
       "videoSize": 17186317
     },
     {
-      "id": "hekaya-ep19",
+      "id": "xln9SMyV_FI",
       "title": "بحيرة قتلت ١٧٤٦ واحد في ليلة... ومن غير ما حد يشوف حاجة",
-      "published": "",
-      "url": "",
+      "published": "2026-12-22",
+      "url": "https://youtube.com/shorts/xln9SMyV_FI",
       "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep19-v2.jpg",
       "duration": "0:57",
-      "status": "scheduled",
+      "status": "published",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep19-v2.mp4",
-      "videoSize": 17053420,
-      "scheduledFor": "2026-12-22T14:00+02:00"
+      "videoSize": 17053420
     },
     {
       "id": "hekaya-ep20",
