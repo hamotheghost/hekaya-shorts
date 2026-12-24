@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -221,7 +221,7 @@
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep21.mp4",
       "videoSize": 18015096,
-      "scheduledFor": "2026-12-24T14:00+02:00"
+      "scheduledFor": "2026-12-30T14:00+02:00"
     },
     {
       "id": "KKaMV6inERc",
@@ -231,7 +231,7 @@
       "thumbnail": "",
       "duration": "1:00",
       "status": "scheduled",
-      "scheduledFor": "2026-12-25T14:00+02:00"
+      "scheduledFor": "2026-12-31T14:00+02:00"
     },
     {
       "id": "hekaya-ep22",
@@ -243,7 +243,7 @@
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep22.mp4",
       "videoSize": 16565214,
-      "scheduledFor": "2026-12-26T14:00+02:00"
+      "scheduledFor": "2027-01-01T14:00+02:00"
     },
     {
       "id": "hekaya-ep23",
@@ -255,7 +255,7 @@
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep23.mp4",
       "videoSize": 14904990,
-      "scheduledFor": "2026-12-27T14:00+02:00"
+      "scheduledFor": "2027-01-02T14:00+02:00"
     },
     {
       "id": "hekaya-ep24",
@@ -267,7 +267,7 @@
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep24.mp4",
       "videoSize": 17901632,
-      "scheduledFor": "2026-12-28T14:00+02:00"
+      "scheduledFor": "2027-01-03T14:00+02:00"
     },
     {
       "id": "hekaya-ep17",
@@ -279,7 +279,7 @@
       "status": "scheduled",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep17.mp4",
       "videoSize": 17628675,
-      "scheduledFor": "2026-12-29T14:00+02:00"
+      "scheduledFor": "2027-01-04T14:00+02:00"
     }
   ]
 }
