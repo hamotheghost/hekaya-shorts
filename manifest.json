@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -223,16 +223,15 @@
       "videoSize": 15182942
     },
     {
-      "id": "hekaya-ep28",
+      "id": "HZV3KlSFEMc",
       "title": "رمضان بييجي في الشتا مرة وفي الصيف مرة... إزاي؟",
-      "published": "",
-      "url": "",
+      "published": "2026-12-25",
+      "url": "https://youtube.com/shorts/HZV3KlSFEMc",
       "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep28.jpg",
       "duration": "1:10",
-      "status": "scheduled",
+      "status": "published",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep28.mp4",
-      "videoSize": 15469796,
-      "scheduledFor": "2026-12-25T14:00+02:00"
+      "videoSize": 15469796
     },
     {
       "id": "hekaya-ep29",
