@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -236,14 +236,13 @@
     {
       "id": "KJ0lvWCu7d8",
       "title": "أقدم أثر إسلامي لسه واقف بتاريخه مكتوب على حيطانه",
-      "published": "",
-      "url": "",
+      "published": "2026-12-26",
+      "url": "https://youtube.com/shorts/KJ0lvWCu7d8",
       "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep29.jpg",
       "duration": "1:12",
-      "status": "scheduled",
+      "status": "published",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep29.mp4",
-      "videoSize": 14085029,
-      "scheduledFor": "2026-12-26T14:00+02:00"
+      "videoSize": 14085029
     },
     {
       "id": "TOMkfnB4y34",
