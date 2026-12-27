@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -247,14 +247,13 @@
     {
       "id": "TOMkfnB4y34",
       "title": "مستشفى سنة ٨٧٢... والعلاج فيه ببلاش",
-      "published": "",
-      "url": "",
+      "published": "2026-12-27",
+      "url": "https://youtube.com/shorts/TOMkfnB4y34",
       "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep30.jpg",
       "duration": "1:04",
-      "status": "scheduled",
+      "status": "published",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep30.mp4",
-      "videoSize": 10805988,
-      "scheduledFor": "2026-12-27T14:00+02:00"
+      "videoSize": 10805988
     },
     {
       "id": "R1MOubcMl1k",
