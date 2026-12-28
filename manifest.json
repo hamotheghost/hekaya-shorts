@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -258,14 +258,13 @@
     {
       "id": "R1MOubcMl1k",
       "title": "أول جامع في القاهرة... واتبنى قبل ما المدينة تكمّل",
-      "published": "",
-      "url": "",
+      "published": "2026-12-28",
+      "url": "https://youtube.com/shorts/R1MOubcMl1k",
       "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep31.jpg",
       "duration": "1:04",
-      "status": "scheduled",
+      "status": "published",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep31.mp4",
-      "videoSize": 11217450,
-      "scheduledFor": "2026-12-28T14:00+02:00"
+      "videoSize": 11217450
     },
     {
       "id": "AlVbGyjml5o",
