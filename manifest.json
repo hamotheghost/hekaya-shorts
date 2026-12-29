@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -269,14 +269,13 @@
     {
       "id": "AlVbGyjml5o",
       "title": "مليون و٦٧٣ ألف حاج في موسم واحد... الأرقام الرسمية",
-      "published": "",
-      "url": "",
+      "published": "2026-12-29",
+      "url": "https://youtube.com/shorts/AlVbGyjml5o",
       "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep32.jpg",
       "duration": "1:17",
-      "status": "scheduled",
+      "status": "published",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep32.mp4",
-      "videoSize": 12647923,
-      "scheduledFor": "2026-12-29T14:00+02:00"
+      "videoSize": 12647923
     },
     {
       "id": "n82cGUpDv0w",
