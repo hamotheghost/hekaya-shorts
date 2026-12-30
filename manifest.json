@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -280,14 +280,13 @@
     {
       "id": "n82cGUpDv0w",
       "title": "٩ شباب ماتوا في ليلة واحدة... والقضية اتقفلت مرتين",
-      "published": "",
-      "url": "",
+      "published": "2026-12-30",
+      "url": "https://youtube.com/shorts/n82cGUpDv0w",
       "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep21.jpg",
       "duration": "1:00",
-      "status": "scheduled",
+      "status": "published",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep21.mp4",
-      "videoSize": 18015096,
-      "scheduledFor": "2026-12-30T14:00+02:00"
+      "videoSize": 18015096
     },
     {
       "id": "KKaMV6inERc",
