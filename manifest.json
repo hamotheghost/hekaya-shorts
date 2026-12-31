@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -291,12 +291,11 @@
     {
       "id": "KKaMV6inERc",
       "title": "أشهر رسالة تلغراف في التاريخ... والقصة مش زي ما بنقولها",
-      "published": "",
-      "url": "",
+      "published": "2026-12-31",
+      "url": "https://youtube.com/shorts/KKaMV6inERc",
       "thumbnail": "",
-      "duration": "1:01",
-      "status": "scheduled",
-      "scheduledFor": "2026-12-31T14:00+02:00"
+      "duration": "1:00",
+      "status": "published"
     },
     {
       "id": "cjSeMVpoiDo",
