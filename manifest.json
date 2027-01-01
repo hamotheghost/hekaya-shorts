@@ -1,6 +1,6 @@
 {
   "channel": "حكاية كل ليلة",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "videos": [
     {
       "id": "CFKmgNQ69WY",
@@ -300,14 +300,13 @@
     {
       "id": "cjSeMVpoiDo",
       "title": "غابة كاملة اتشالت في ثانية... ومن غير حفرة",
-      "published": "",
-      "url": "",
+      "published": "2027-01-01",
+      "url": "https://youtube.com/shorts/cjSeMVpoiDo",
       "thumbnail": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep22.jpg",
       "duration": "0:56",
-      "status": "scheduled",
+      "status": "published",
       "videoUrl": "https://github.com/hamotheghost/hekaya-shorts/releases/download/videos/hekaya-ep22.mp4",
-      "videoSize": 16565214,
-      "scheduledFor": "2027-01-01T14:00+02:00"
+      "videoSize": 16565214
     },
     {
       "id": "jEh9Jsc5z9Q",
